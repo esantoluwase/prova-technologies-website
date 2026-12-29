@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://esantoluwase.github.io/prova-technologies-website/sitemap.xml
+
+Sitemap: https://prova-technologies.netlify.app/sitemap.xml
