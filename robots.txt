@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://esantoluwase.github.io/prova-technologies-website/sitemap.xml
